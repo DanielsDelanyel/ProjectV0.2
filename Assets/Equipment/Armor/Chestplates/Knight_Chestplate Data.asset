@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 926aaa2ab3fb832429d431f9ebb0117a, type: 3}
+  m_Name: Knight_Chestplate Data
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Epicki Pancerz Rycerza
+  icon: {fileID: 4764624474890240528, guid: f89710bb81084194d84cb199ec825dd6, type: 3}
+  description: "Pancerz p\u0142ytowy, prze\u017Cy\u0142 wielu w\u0142a\u015Bcicieli
+    i wiele bitew.\n\n(+12 Obrony)\n(+1 Si\u0142y)\n(+2 Witalno\u015B\u0107)"
+  itemType: 5
+  rarity: 2
+  healAmount: 0
+  damageBonus: 0
+  armorBonus: 12
+  strengthBonus: 1
+  vitalityBonus: 2
+  agilityBonus: 0
+  intellegenceBonus: 0
+  itemPrefab: {fileID: 8829974157651610039, guid: f1e5eb286304fe743bd09c33352b8ad0, type: 3}

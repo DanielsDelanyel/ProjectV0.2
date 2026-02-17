@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 926aaa2ab3fb832429d431f9ebb0117a, type: 3}
+  m_Name: WarriorsHelmet_Data
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "He\u0142m Wojownika"
+  icon: {fileID: -4335791808367716659, guid: 9906e9cce8dd9be4986394c9ddd23f80, type: 3}
+  description: "He\u0142m prawdziwego wojownika, drzemie w nim dziwna moc, kt\xF3ra
+    sprowadza na posiadacza Si\u0142\u0119...\n\n(+7 Obrony)\n(+1 Si\u0142y)\n(+1
+    Witalno\u015Bci)\n(+1 Zr\u0119czno\u015Bci)"
+  itemType: 4
+  rarity: 2
+  healAmount: 0
+  damageBonus: 0
+  armorBonus: 7
+  strengthBonus: 1
+  vitalityBonus: 1
+  agilityBonus: 1
+  intellegenceBonus: 0
+  itemPrefab: {fileID: 8829974157651610039, guid: 5937bfdb2dc92654090957a90c1a5ba3, type: 3}
